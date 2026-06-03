@@ -1,0 +1,62 @@
+# Compiled Java files
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+
+# Build directories
+bin/
+build/
+dist/
+target/
+
+# IDE and editor directories
+.vscode/
+.idea/
+*.iml
+*.iws
+*.ipr
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+.Trashes
+
+# Environment and local configuration
+.env
+.env.local
+*.properties.local
+config.local.*
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+.temp/
+
+# Dependencies (if using Maven/Gradle in future)
+.m2/
+.gradle/
+gradle/
+
+# Output files
+out/
+output/
+results/
